@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Code Frequency Analysis</title>
+    <style>
+        body {
+            font-family: 'Calibri', Arial, sans-serif;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            background: #f5f5f5;
+            color: #333;
+        }
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #0066cc;
+            border-bottom: 3px solid #0066cc;
+            padding-bottom: 10px;
+            margin-bottom: 30px;
+        }
+        h2 {
+            color: #005299;
+            margin-top: 40px;
+            margin-bottom: 20px;
+            font-size: 1.4em;
+            background: #e6f2ff;
+            padding: 10px 15px;
+            border-left: 4px solid #0066cc;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        th {
+            background-color: #0066cc;
+            color: white;
+            padding: 12px;
+            text-align: left;
+            font-weight: bold;
+            border: 1px solid #0052a3;
+        }
+        td {
+            padding: 10px 12px;
+            border: 1px solid #ddd;
+        }
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+        tr:hover {
+            background-color: #fff8e1;
+        }
+        .highlight {
+            background-color: #ffeb3b;
+            font-weight: bold;
+            padding: 2px 6px;
+            border-radius: 3px;
+        }
+        .summary-box {
+            background: #e8f5e9;
+            border-left: 4px solid #4caf50;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+        .summary-box strong {
+            color: #2e7d32;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Product Code Frequency Analysis by Company & Year</h1>
+        
+        <div class="summary-box">
+            <strong>Key Finding:</strong> Product codes 3.08.01, 3.04.01, 3.18.03, 3.07.01, and 3.04.09 appear most frequently across different companies and years.
+        </div>
+
+        <h2>Most Frequently Appearing Product Codes (Overall)</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Product Code</th>
+                    <th>Total Occurrences</th>
+                    <th>Service Category</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td class="highlight">3.08.01</td><td class="highlight">12</td><td>Marine Vessels (PSV, FSIV, Crew Boats, Tugs, Security Vessels)</td></tr>
+                <tr><td class="highlight">3.04.01</td><td class="highlight">6</td><td>Drilling Rigs (Land, Swamp, Various Capacities)</td></tr>
+                <tr><td class="highlight">3.04.09</td><td class="highlight">5</td><td>Wireline Services (Logging, Perforation, Electric Line)</td></tr>
+                <tr><td class="highlight">3.18.03</td><td class="highlight">5</td><td>Catering Services (Various Locations)</td></tr>
+                <tr><td class="highlight">3.18.05</td><td class="highlight">4</td><td>Security Services (Guarding, Private Unarmed)</td></tr>
+                <tr><td>3.07.01</td><td>4</td><td>Inspection Services (Hydrocarbon Facilities, QA/QC)</td></tr>
+                <tr><td>3.04.03</td><td>4</td><td>Cementing Services</td></tr>
+                <tr><td>3.04.18</td><td>4</td><td>Pressure Pumping/Nitrogen/Coiled Tubing Services</td></tr>
+                <tr><td>3.14.05, 3.14.07</td><td>4</td><td>Insurance Services</td></tr>
+                <tr><td>3.08.17</td><td>3</td><td>Vehicle/Fleet/Travel Services</td></tr>
+            </tbody>
+        </table>
+
+        <h2>2025 - Product Codes by Company</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Product Code</th>
+                    <th>Company/Operator</th>
+                    <th>Count</th>
+                    <th>Service Type</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td class="highlight">3.08.01</td><td>Not specified (various)</td><td class="highlight">9</td><td>Fast Crew Boats, PSV, FSIV, Terminal Tugs, OIMR Vessel, Security Vessels</td></tr>
+                <tr><td>3.04.01</td><td>Seplat, Not specified</td><td>4</td><td>Land Drilling Rigs (15K, 10K), Swamp Barge Rig</td></tr>
+                <tr><td>3.18.03</td><td>Shell (Bonga), Shell (Agbami), Not specified</td><td>4</td><td>Catering for FPSO, Western Assets, Lagos</td></tr>
+                <tr><td>3.07.01</td><td>Oando Energy Resources, Not specified</td><td>3</td><td>Inspection & Analysis of Hydrocarbon Facilities</td></tr>
+                <tr><td>3.04.09</td><td>SNEPCO, Not specified</td><td>3</td><td>Electric Line, Wireline Logging, Wellhead Equipment</td></tr>
+                <tr><td>3.10.13</td><td>Not specified</td><td>2</td><td>Enhanced Full Tensor Gradiometry, Stress Field Detection</td></tr>
+                <tr><td>3.08.04</td><td>Not specified</td><td>2</td><td>Walk-to-Work Vessel, Accommodation Barge</td></tr>
+                <tr><td>3.09.01, 3.09.02, 3.09.03</td><td>Not specified</td><td>2</td><td>Offshore Positioning & Seabed Survey</td></tr>
+                <tr><td>3.04.15</td><td>Not specified</td><td>2</td><td>Expandable Sand Screen, Well Cementing</td></tr>
+                <tr><td>3.04.17</td><td>Not specified</td><td>2</td><td>Sand Control, Stimulation, Clean Out Services</td></tr>
+                <tr><td>3.04.03</td><td>Not specified</td><td>2</td><td>Cementing and Pressure Pumping Services</td></tr>
+                <tr><td>3.08.10</td><td>Not specified</td><td>2</td><td>Freight Forwarding & Customs Clearance</td></tr>
+                <tr><td>3.04.33</td><td>Not specified</td><td>2</td><td>Oil Country Tubular Goods (OCTG), Tubular Inspection</td></tr>
+                <tr><td>3.15.04</td><td>Not specified</td><td>2</td><td>Well Plug and Abandonment Service</td></tr>
+                <tr><td>3.04.18</td><td>Not specified</td><td>2</td><td>Coiled Tubing, Nitrogen Generation</td></tr>
+                <tr><td>3.14.05, 3.14.07</td><td>Not specified</td><td>2</td><td>Insurance Services</td></tr>
+                <tr><td>1.01.09, 3.04.06, 3.04.07</td><td>SNEPCO, Not specified</td><td>2</td><td>Drilling System Services</td></tr>
+            </tbody>
+        </table>
+
+        <h2>2024 - Product Codes by Company</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Product Code</th>
+                    <th>Company/Operator</th>
+                    <th>Count</th>
+                    <th>Service Type</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td class="highlight">3.08.01</td><td>Not specified</td><td class="highlight">3</td><td>Platform Supply Vessels, Security Vessels</td></tr>
+                <tr><td>3.18.05</td><td>Not specified</td><td>3</td><td>Private Unarmed Security Services (JV & DW)</td></tr>
+                <tr><td>3.04.09</td><td>Not specified</td><td>2</td><td>Wireline Logging, Perforation, VSP Services</td></tr>
+                <tr><td>3.05.18</td><td>SPDC</td><td>2</td><td>Preservation Services (West & East Warehouses)</td></tr>
+                <tr><td>1.01.04</td><td>TEPNG JV, Not specified</td><td>2</td><td>Oil Country Tubular Goods (OCTG)</td></tr>
+                <tr><td>3.04.18</td><td>Western Asset</td><td>2</td><td>Nitrogen Generation, Pressure Pumping</td></tr>
+                <tr><td>3.14.05, 3.14.07</td><td>Not specified</td><td>2</td><td>Insurance Services (Bonga North, General)</td></tr>
+                <tr><td>2.07.02</td><td>NNPC/First E&P, TUCN, Upstream Nigeria</td><td>3</td><td>Supply of AGO/Petroleum Products</td></tr>
+                <tr><td>3.02.19, 3.02.23</td><td>Not specified</td><td>2</td><td>Subsurface Consultancy Services</td></tr>
+                <tr><td>4.06.01</td><td>Not specified</td><td>2</td><td>Construction Support Services</td></tr>
+                <tr><td>1.01.07</td><td>TEPNG JV</td><td>1</td><td>Well Head and Xmas Tree Services</td></tr>
+                <tr><td>3.07.01</td><td>Seplat West</td><td>1</td><td>Corrosion Condition Monitoring</td></tr>
+            </tbody>
+        </table>
+
+        <h2>Companies with Multiple Tenders (2024-2025)</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Company/Operator</th>
+                    <th>Total Tenders</th>
+                    <th>Common Product Codes</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>Oando Energy Resources</td><td>4</td><td>3.05.01, 3.07.01 (multiple times)</td></tr>
+                <tr><td>SNEPCO</td><td>3</td><td>1.01.06, 1.01.09, 1.01.10, 3.04.06, 3.04.07, 3.04.09</td></tr>
+                <tr><td>Shell (Bonga FPSO)</td><td>3</td><td>3.18.03, 2.07.08</td></tr>
+                <tr><td>Shell (Agbami FPSO)</td><td>2</td><td>3.01.01-3.01.13, 3.18.03, 3.18.04</td></tr>
+                <tr><td>SPDC</td><td>7</td><td>1.05.02, 1.09.01, 3.01.07, 3.04.19, 3.05.18 (West & East), 3.10.16</td></tr>
+                <tr><td>Seplat/Seplat West</td><td>3</td><td>3.04.01, 3.07.01, 3.07.04, 3.07.05</td></tr>
+                <tr><td>TEPNG JV</td><td>2</td><td>1.01.04, 1.01.07</td></tr>
+                <tr><td>NNPC (Various JVs)</td><td>3</td><td>2.07.02, 3.08.17, 3.18.05</td></tr>
+            </tbody>
+        </table>
+
+        <h2>Product Code Categories - Multiple Occurrences</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Category</th>
+                    <th>Product Codes</th>
+                    <th>Total Count</th>
+                    <th>Years</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>Marine Vessels & Support</td><td>3.08.01, 3.08.04, 3.08.02</td><td>14</td><td>2024, 2025</td></tr>
+                <tr><td>Drilling Services</td><td>3.04.01, 3.04.03, 3.04.06, 3.04.07</td><td>12</td><td>2024, 2025</td></tr>
+                <tr><td>Wireline & Logging</td><td>3.04.09, 1.01.10</td><td>5</td><td>2024, 2025</td></tr>
+                <tr><td>Catering & Hospitality</td><td>3.18.03, 3.18.04</td><td>5</td><td>2024, 2025</td></tr>
+                <tr><td>Security Services</td><td>3.18.05</td><td>4</td><td>2024, 2025</td></tr>
+                <tr><td>Inspection Services</td><td>3.07.01, 3.07.04, 3.07.05, 3.07.08</td><td>6</td><td>2024, 2025</td></tr>
+                <tr><td>Insurance</td><td>3.14.05, 3.14.07</td><td>4</td><td>2024, 2025</td></tr>
+                <tr><td>OCTG & Tubulars</td><td>1.01.04, 3.04.33</td><td>4</td><td>2024, 2025</td></tr>
+                <tr><td>Petroleum Products Supply</td><td>2.07.02, 2.07.08</td><td>5</td><td>2024, 2025</td></tr>
+                <tr><td>Survey & Positioning</td><td>3.09.01, 3.09.02, 3.09.03</td><td>4</td><td>2024, 2025</td></tr>
+            </tbody>
+        </table>
+    </div>
+</body>
+</html>
